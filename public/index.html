@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mensageiro Local</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Mensageiro Local</h1>
+        <p class="subtitulo">Compartilhe suas mensagens!</p>
+
+        <form id="form-mensagem">
+            <label for="usuario">Seu nome</label>
+            <input type="text" id="usuario" placeholder="Digite seu nome" maxlength="40" required>
+
+            <label for="texto">Mensagem</label>
+            <textarea id="texto" placeholder="Escreva sua mensagem..." maxlength="500" required></textarea>
+
+            <button type="submit">Enviar mensagem</button>
+        </form>
+
+        <p id="status"></p>
+
+        <section class="lista">
+            <h2>Mensagens recebidas</h2>
+            <p id="total">Total de mensagens: 0</p>
+            <div id="lista-mensagens"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
